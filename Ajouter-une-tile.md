@@ -7,12 +7,12 @@ Imaginons que nous voulions créer une tile solide appelée 'Mur'.
    * Enfin, appeler la fonction `this.setSolid()` pour définir la Tile comme un bloc solide que les entités ne pourront pas traverser.
 
 **Ce qui donnerait donc** :
-`class Mur extends Tile {\n
+```class Mur extends Tile {
     constructor(game) {
         super(game, "mur", 200);
         this.setSolid();
     }
-}`
+}```
 
 
 2. 
