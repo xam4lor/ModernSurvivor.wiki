@@ -1,38 +1,40 @@
 ## Contexte
-Création d'une tile solide appelée 'Mur'.
+Création d'un niveau appelé 'Bourg Palette'.
 
 ## Javascript
-### La classe de la Tile
-1. Créer le fichier Javascript `/scripts/tiles/Mur.js` et créer une classe `Mur extends Tile` à l'intérieur de ce fichier.
-2. Puis, créer le constructeur prenant en paramètre la classe `Game.js` sous le champ `game`, et utiliser le mot clé `super(game, "mur", zIndex)` à l'intérieur. Le paramètres `zIndex` peut être 0 (_une tile de background_), 1 (_une tile de background supérieure_) ou 200 (_tile au dessus des entités_).
-3. Enfin, appeler la fonction `this.setSolid()` pour définir la Tile comme un bloc solide que les entités ne pourront pas traverser.
+### La classe du niveau
+1. Créer le fichier Javascript `/scripts/levels/BourgPalette.js` et créer une classe `BourgPalette extends Level` à l'intérieur de ce fichier.
+2. Puis, créer le constructeur prenant en paramètre la classe `Game.js` sous le champ `game`, ainsi que la liste des tiles du jeu sous forme d'un tableau sous le champ `tilesArray` et utiliser le mot clé `super(game, tilesArray, "BourgPalette")` à l'intérieur.
 
 **Ce qui donnerait donc** :
 ```javascript
-class Mur extends Tile {
-    constructor(game) {
-        super(game, "mur", 200);
-        this.setSolid();
+class BourgPalette extends Level {
+    constructor(game, tilesArray) {
+        super(game, tilesArray, "BourgPalette");
     }
 }
 ```
 
-### Référencer la Tile
-* Dans le fichier `/script/Tiles.js`, ajouter une ligne dans le constructeur comme `this.mur = new Mur(game);`.
+### Référencer le niveau
+* Dans le fichier `/script/LevelContainer.js`, ajouter une ligne dans l'objet `levels` du constructeur (**ne pas oublier** de rajouter une virgule a la fin de la ligne précédente).
 * Le fichier sera donc :
 ```javascript
-class Tiles {
+class LevelContainer {
     constructor(game) {
         // [...]
-
-        this.mur = new Mur(game);
+        this.levels = {
+            // [...] **,**
+            "BOURG_PALETTE" : new BourgPalette(game, this.tiles)
+        };
     }
+
+    // [...]
 }
 ```
 
 
 ## HTML
-* Dans le fichier `/index.html`, ajouter une ligne après la déclaration du script `/script/tiles/Tile.js` faisant référence au script `/script/tiles/Mur.js`.
+* Dans le fichier `/index.html`, ajouter une ligne après la déclaration du script `/script/levels/Level.js` en faisant référence au script `/script/levels/BourgPalette.js`.
 * Le fichier sera donc sous la forme :
 ```html
 <html>
@@ -43,12 +45,10 @@ class Tiles {
     <body onload="launchGame();">
         <!-- [...] -->
 
-        <script src="/script/tiles/Tile.js"></script>
-        <script src="/script/tiles/Mur.js"></script>
+        <script src="/script/levels/Level.js"></script>
+        <script src="/script/levels/BourgPalette.js"></script>
     </body>
 </html>
 ```
 
 ## Textures
-* Ajouter l'image au format `PNG` dans le fichier `/img/sprite/`, sous la forme `/img/sprite/mur.png`.
-* **Attention :** le nom du fichier doit être **exactement** le même que le nom passé par la fonction `super()` dans le constructeur de `Mur.js`.
