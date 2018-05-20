@@ -18,7 +18,7 @@ class Mur extends Tile {
 ```
 
 ### Référencer la Tile
-Dans le fichier `/script/Tiles.js`, ajouter une ligne dans le constructeur comme 'this.mur = new Mur(game);'
+Dans le fichier `/script/Tiles.js`, ajouter une ligne dans le constructeur comme `this.mur = new Mur(game);`
 Le fichier sera donc :
 ```javascript
 class Tiles {
