@@ -56,24 +56,24 @@ class LevelContainer {
 * Le fichier DOIT se présenter sous la forme :
 ```json
 {
-    "height" : h, /* avec h le nombre de tiles de hauteur */
-    "width"  : w, /* avec w le nombre de tiles de largeur*/
+    "height" : h, avec h le nombre de tiles de hauteur
+    "width"  : w, avec w le nombre de tiles de largeur
     "entities" : {
         "player" : {
-            "x" : x, /* avec x position par défaut en x du joueur */
-            "y" : y  /* avec y position par défaut en y du joueur */
+            "x" : x, avec x position par défaut en x du joueur
+            "y" : y  avec y position par défaut en y du joueur
         },
-        "npc" : {}  /* en développement */
+        "npc" : {}  en développement
     },
     "tiles" : {
         "0" : [
-            "t", /* avec t le nom de la tile à afficher */
+            "t", avec t le nom de la tile à afficher
             [...],
             "w"
         ],
         [...],
         "h - 1" : [
-            "t", /* avec t le nom de la tile à afficher */
+            "t", avec t le nom de la tile à afficher
             [...],
             "w"
         ],
