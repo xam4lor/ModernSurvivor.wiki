@@ -32,7 +32,7 @@ class Tiles {
 
 
 ## HTML
-* Dans le fichier `/index.html`, ajouter une ligne après la déclaration du script `/script/tiles/Tile.js` faisant référence au script `/script/tiles/Mur.js`.
+* Dans le fichier `/index.html`, ajouter une ligne après la déclaration du script `/script/tiles/Tile.js` en faisant référence au script `/script/tiles/Mur.js`.
 * Le fichier sera donc sous la forme :
 ```html
 <html>
