@@ -63,7 +63,7 @@ class LevelContainer {
             "x" : "x avec x position par défaut en x du joueur",
             "y" : "y avec y position par défaut en y du joueur"
         },
-        "npc" : {}  en développement
+        "npc" : {}
     },
     "tiles" : {
         "0" : [
@@ -71,7 +71,7 @@ class LevelContainer {
             "[...]" : "[...]",
             "t (w - 1)" : "avec t le nom de la tile à afficher"
         ],
-        "[...]",
+        "[...]" : "[...]",
         "h - 1" : [
             "t" : "avec t le nom de la tile à afficher",
             "[...]" : "[...]",
