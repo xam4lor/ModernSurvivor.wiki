@@ -45,6 +45,8 @@ Le fichier sera donc sous la forme :
 
         <script src="/script/tiles/Tile.js"></script>
         <script src="/script/tiles/Mur.js"></script>
+    </body>
+</html>
 ```
 
 ## Textures
