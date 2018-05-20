@@ -51,4 +51,36 @@ class LevelContainer {
 </html>
 ```
 
-## Textures
+## Créer le fichier JSON
+* Créer le fichier `/conf/levels/BourgPalette.json` (**Attention :** le fichier doit avoir le même nom que celui donné en paramètres dans `BourgPalette.js` via le mot clé `super()`).
+* Le fichier DOIT se présenter sous la forme :
+```json
+{
+    "height" : h, /* avec h le nombre de tiles de hauteur */
+    "width"  : w, /* avec w le nombre de tiles de largeur*/
+    "entities" : {
+        "player" : {
+            "x" : x, /* avec x position par défaut en x du joueur */
+            "y" : y  /* avec y position par défaut en y du joueur */
+        },
+        "npc" : {}  /* en développement */
+    },
+    "tiles" : {
+        "0" : [
+            "t", /* avec t le nom de la tile à afficher */
+            [...],
+            "w"
+        ],
+        [...],
+        "h - 1" : [
+            "t", /* avec t le nom de la tile à afficher */
+            [...],
+            "w"
+        ],
+    }
+}
+```
+
+## Fin
+* Le niveau vient donc bien d'être ajouté.
+* Il ne reste plus qu'à attendre qu'un développeur code le moment où ce niveau doit s'afficher.
