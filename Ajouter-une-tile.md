@@ -1,5 +1,5 @@
 ## Contexte
-Imaginons que nous voulions créer une tile solide appelée 'Mur'.
+Création d'une tile solide appelée 'Mur'.
 
 ## Javascript
 ### La classe de la Tile
@@ -50,3 +50,5 @@ Le fichier sera donc sous la forme :
 ```
 
 ## Textures
+Ajouter l'image au format `PNG` dans le fichier `/img/sprite/`, sous la forme `/img/sprite/mur.png`.
+**Attention :** le nom du fichier doit être **exactement** le même que le nom passé par la fonction `super()` dans le constructeur de `Mur.js`.
