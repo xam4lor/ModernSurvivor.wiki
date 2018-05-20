@@ -67,15 +67,15 @@ class LevelContainer {
     },
     "tiles" : {
         "0" : [
-            "t" : "avec t le nom de la tile à afficher",
+            "nom de la première tile en partant de la gauche à afficher",
             "[...]" : "[...]",
-            "t (w - 1)" : "avec t le nom de la tile à afficher"
+            "nom de la dernière tile (w - 1) en partant de la gauche à afficher"
         ],
         "[...]" : "[...]",
         "h - 1" : [
-            "t" : "avec t le nom de la tile à afficher",
+            "nom de la première tile en partant de la gauche à afficher",
             "[...]" : "[...]",
-            "t (w - 1)" : "avec t le nom de la tile à afficher"
+            "nom de la dernière tile (w - 1) en partant de la gauche à afficher"
         ]
     }
 }
