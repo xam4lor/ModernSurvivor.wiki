@@ -18,8 +18,8 @@ class Mur extends Tile {
 ```
 
 ### Référencer la Tile
-Dans le fichier `/script/Tiles.js`, ajouter une ligne dans le constructeur comme `this.mur = new Mur(game);`.
-Le fichier sera donc :
+* Dans le fichier `/script/Tiles.js`, ajouter une ligne dans le constructeur comme `this.mur = new Mur(game);`.
+* Le fichier sera donc :
 ```javascript
 class Tiles {
     constructor(game) {
@@ -32,8 +32,8 @@ class Tiles {
 
 
 ## HTML
-Dans le fichier `/index.html`, ajouter une ligne après la déclaration du script `/script/tiles/Tile.js` faisant référence au script `/script/tiles/Mur.js`.
-Le fichier sera donc sous la forme :
+* Dans le fichier `/index.html`, ajouter une ligne après la déclaration du script `/script/tiles/Tile.js` faisant référence au script `/script/tiles/Mur.js`.
+* Le fichier sera donc sous la forme :
 ```html
 <html>
     <head>
@@ -50,5 +50,5 @@ Le fichier sera donc sous la forme :
 ```
 
 ## Textures
-Ajouter l'image au format `PNG` dans le fichier `/img/sprite/`, sous la forme `/img/sprite/mur.png`.
-**Attention :** le nom du fichier doit être **exactement** le même que le nom passé par la fonction `super()` dans le constructeur de `Mur.js`.
+* Ajouter l'image au format `PNG` dans le fichier `/img/sprite/`, sous la forme `/img/sprite/mur.png`.
+* **Attention :** le nom du fichier doit être **exactement** le même que le nom passé par la fonction `super()` dans le constructeur de `Mur.js`.
