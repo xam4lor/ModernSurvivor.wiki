@@ -18,7 +18,7 @@ class Mur extends Tile {
 ```
 
 ### Référencer la Tile
-Dans le fichier `/script/Tiles.js`, ajouter une ligne dans le constructeur comme `this.mur = new Mur(game);`
+Dans le fichier `/script/Tiles.js`, ajouter une ligne dans le constructeur comme `this.mur = new Mur(game);`.
 Le fichier sera donc :
 ```javascript
 class Tiles {
@@ -32,5 +32,19 @@ class Tiles {
 
 
 ## HTML
+Dans le fichier `/index.html`, ajouter une ligne après la déclaration du script `/script/tiles/Tile.js` faisant référence au script `/script/tiles/Mur.js`.
+Le fichier sera donc sous la forme :
+```html
+<html>
+    <head>
+        <!-- [...] -->
+    </head>
+
+    <body onload="launchGame();">
+        <!-- [...] -->
+
+        <script src="/script/tiles/Tile.js"></script>
+        <script src="/script/tiles/Mur.js"></script>
+```
 
 ## Textures
