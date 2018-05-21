@@ -51,7 +51,9 @@ class Tiles {
 
 ## Textures
 * Ajouter l'image au format `PNG` dans le fichier `/img/sprite/`, sous la forme `/img/sprite/mur.png`.
-* **Attention :** le nom du fichier doit être **exactement** le même que le nom passé par la fonction `super()` dans le constructeur de `Mur.js`.
+* **Attention :**
+   * Le nom du fichier doit être **exactement** le même que le nom passé par la fonction `super()` dans le nom passé par la fonction `super()` dans le constructeur de `Mur.js`.
+   * La texture doit avoir une hauteur et une longueur d'un même multiple de 8 pixels (8x8, 16x16, 32x32, 64x64 sont les formats conseillés).
 
 ## Fin
 * La tile vient donc bien d'être ajoutée.
