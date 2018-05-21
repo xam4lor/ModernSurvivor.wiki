@@ -14,7 +14,7 @@ ModernSurvivor est un jeu s'inspirant de la mécanique de jeu de Pokemon et du m
 2. Entrez maintenant dans le dossier que la commande `git clone` a créé appelé 'ModernSurvivor' et lancez une nouvelle console Git, ou entrez les instructions  `cd ModernSurvivor/` dans la console de l'étape sur l'installation de Git. Puis, entrez les instructions `npm install eslint --save-dev` dans cette console.
 3. L'installation est maintenant terminée
 
-## Lancer et modifier le projet
+## Lancer, actualiser et modifier le projet
 ### Npm
 1. Entrez maintenant dans le dossier que la commande `git clone` a créé appelé 'ModernSurvivor' et lancez une nouvelle console Git, ou entrez les instructions  `cd ModernSurvivor/` dans la console de l'étape sur l'installation de Git.
 2. Entrez les instructions `git pull` pour actualiser le projet et ainsi afficher les modifications effectuées par les autres utilisateurs.
